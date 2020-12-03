@@ -73,4 +73,8 @@ Let's assume that you have the next flow:
 "tb1qdaluhxgy9vqd0zjwa8chlwdfn78dfc0shsgtyq" -> "tb1q9dqgds2getn6yt78rdqmt0qyndwyu2xkyc9d3d" -> "tb1qya6tntgs9gygacfvcx5fkyzf8vu7j6g5yf4e6x"
 ```
 
-Essentially the transaction is defined and then hashed and that hash is encrypted with the private key of the transaction creator (spender) - that becomes a signature of the transaction - and is used by all the nodes in the network to validate the transaction, and ensure that corresponding public key is the one used as the beneficiary of the output referenced in the transaction inputs.
+Where the first address on a chain is the sender, the last one is the recipient and validator wallet as an intermediary between.
+ 
+Essentially the transaction is defined and then hashed and that hash is encrypted with the private key of the transaction creator (sender) - that becomes a signature of the transaction - and is used by all the nodes in the network to validate the transaction, and ensure that corresponding public key is the one used as the beneficiary of the output referenced in the transaction inputs.
+
+And we can apply bounties for the interested gateway senders based on potential validator rewards (the size of recipient bounties should be calculated based on your economy incentives and gained rewards)  
