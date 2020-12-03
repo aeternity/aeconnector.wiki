@@ -4,7 +4,7 @@ So the economic incentive is to support the smallest amount of _fee_ as **possib
 
 ##### There are 3 economic models which allow you to gain passive income from your validators activities:
 
-###### Solo sender and recipient 
+###### Cycled sender
 
 ###### Regular sender
 
